@@ -26,7 +26,7 @@ End-to-end pipeline analyzing sleep, steps, calories & water intake to predict f
 AI-powered platform that recommends personalized career paths based on skills, interests, aptitude, and personality traits. Combines ML with psychology-backed assessments.
 > [View project](https://github.com/Tanmeet-25/MindTrail)
 
-### 📦 Warehouse Optimization *(In Progress)*
+### 📦 Warehouse Optimization 
 BFS-powered warehouse pathfinding system with Monte Carlo simulation for route optimization. Built with Python and deployed as a Streamlit app.
 > [View project](https://github.com/synadshah2213/warehouse_optimization)
 
